@@ -1,0 +1,89 @@
+{
+  "train_years": "<= 2020",
+  "test_years": "> 2020",
+  "n_train": 119,
+  "n_test": 88,
+  "best_parametric_by_AIC_train": "P2_log_interactions",
+  "parametric_AIC": {
+    "P1_log_main": 404.9575037070619,
+    "P2_log_interactions": 401.2695481762581
+  },
+  "parametric_BIC": {
+    "P1_log_main": 421.6322446657311,
+    "P2_log_interactions": 429.0607831073734
+  },
+  "test_performance_sales_scale": {
+    "param_log_backtransform": {
+      "R2": 0.5224105013353741,
+      "MSE": 97.97583794631973,
+      "MAPD_pct": 187.61506588525341,
+      "wMAPE_pct": 55.485658666016725
+    },
+    "param_P3_levels": {
+      "R2": 0.30094946696868163,
+      "MSE": 143.40780509635982,
+      "MAPD_pct": 1451.6229918145075,
+      "wMAPE_pct": 65.204068625289
+    },
+    "ML_RF": {
+      "R2": 0.5417070456085129,
+      "MSE": 94.01721846260983,
+      "MAPD_pct": 446.37964348370616,
+      "wMAPE_pct": 54.987995752872806
+    },
+    "ML_GBM": {
+      "R2": 0.6085641871746605,
+      "MSE": 80.3017065303869,
+      "MAPD_pct": 745.0195762167268,
+      "wMAPE_pct": 48.78984241541559
+    }
+  },
+  "top_gbm_importances": [
+    [
+      "num__Detailing",
+      0.7554728870528677
+    ],
+    [
+      "num__DTCA",
+      0.1643594965698348
+    ],
+    [
+      "num__year_c",
+      0.06323310543878703
+    ],
+    [
+      "cat__Class_Statin",
+      0.011878936055163054
+    ],
+    [
+      "cat__Class_SSRI",
+      0.005055574883347372
+    ]
+  ],
+  "log_linear_elasticities_by_class": [
+    {
+      "class": "PPI",
+      "elasticity_detailing": -0.13296052439475892,
+      "elasticity_dtca": 0.28637393326153393,
+      "approx_delta_sales_b_for_plus_1M_detailing": -0.025655755622185455,
+      "approx_delta_sales_b_for_plus_1M_dtca": 0.06007805366770367,
+      "dtca_scale_used_median_positive_millions": 64.6057
+    },
+    {
+      "class": "SSRI",
+      "elasticity_detailing": 0.7414424226038929,
+      "elasticity_dtca": 0.12485223766055592,
+      "approx_delta_sales_b_for_plus_1M_detailing": 0.16738664394872788,
+      "approx_delta_sales_b_for_plus_1M_dtca": 0.05068388914379661,
+      "dtca_scale_used_median_positive_millions": 37.5168
+    },
+    {
+      "class": "Statin",
+      "elasticity_detailing": 0.40872005585650273,
+      "elasticity_dtca": 0.4318513779778107,
+      "approx_delta_sales_b_for_plus_1M_detailing": 0.0778815911821569,
+      "approx_delta_sales_b_for_plus_1M_dtca": 0.07560645961561423,
+      "dtca_scale_used_median_positive_millions": 43.5055575
+    }
+  ]
+}
